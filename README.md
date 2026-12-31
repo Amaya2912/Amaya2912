@@ -85,37 +85,6 @@ Hi! I'm **Jhon Amaya**, a Systems Engineering student passionate about technolog
 
 ---
 
-## 🚀 Featured Projects
-
-
-<div align="center">
-
-<a href="https://github.com/JustBeingLuis/CoworkingHub">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JustBeingLuis&repo=CoworkingHub&theme=tokyonight&hide_border=true" alt="CoworkingHub"/>
-</a>
-
-<a href="https://github.com/Daniel-Prada27/Centauri-backend">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Prada27&repo=Centauri-backend&theme=tokyonight&hide_border=true" alt="Centauri Backend"/>
-</a>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amaya2912&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Most Used Languages"/>
-
-</div>
-
-
-
----
-
 ## 🎯 Current Goals
 
 - 🌐 Build modern and responsive web applications.
